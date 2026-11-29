@@ -1,6 +1,3 @@
-<!-- <p align="center">
-  <img src="desert-wave.svg" width="100%" alt="Animated golden desert waves">
-</p> -->
 
 
 <!-- <p align="center">
