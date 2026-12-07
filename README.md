@@ -56,10 +56,10 @@
 </div>
 <br>
 
-<div align="center">
+<!-- <div align="center">
   <img src="https://readme-typing-svg.demolab.com?font=VT323&size=28&pause=1000&color=ECF704&center=true&vCenter=true&width=360&height=40&lines=FEATURED+PROJECTS" alt="FEATURED PROJECTS" />
-</div>
-<div align="center">
+</div> -->
+<!-- <div align="center">
   <a href="https://github.com/gadniyibigira5?tab=repositories">
     <img src="projects-showcase.svg" width="100%" alt="Featured Projects Showcase" />
   </a>
@@ -74,13 +74,13 @@
       <img src="https://img.shields.io/badge/Mobile_App_(EAS)-161b22?style=for-the-badge&logo=expo&logoColor=E8D8B8" alt="Mobile App" />
     </a>
   </p>
-</div>
+</div> -->
 
-<picture>
+<!-- <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/gadniyibigira5/gadniyibigira5/output/github-snake-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/gadniyibigira5/gadniyibigira5/output/github-snake.svg" />
   <img alt="github-snake" src="https://raw.githubusercontent.com/gadniyibigira5/gadniyibigira5/output/github-snake.svg" />
-</picture>
+</picture> -->
 
 <br>
 
